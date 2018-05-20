@@ -1,5 +1,5 @@
-Welcome to the 107-team09 wiki!
+## Welcome to the 107-team09 wiki!
 
-This is our project slide
+### This is our project slide
 
-\< slide here \>
+- \< slide here \>
